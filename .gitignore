@@ -1,0 +1,19 @@
+.env
+.idea/
+.ruff_cache/
+.venv/
+__pycache__/
+*.py[cod]
+.superpowers/
+.worktrees/
+var/news-content-backups/
+
+# 本地配置、生成文件与编辑器文件
+.env.*
+!.env.example
+.DS_Store
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
